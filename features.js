@@ -155,7 +155,7 @@ window.FEATURES = [
   {id:'lips-thin',cat:'lips',fa:'لب باریک',en:'Thin Lips',desc:'لب‌های باریک',prompt:'naturally thin lips',icon:'face',note:'',},
   {id:'lips-full',cat:'lips',fa:'لب پر',en:'Full Lips',desc:'لب‌های پر',prompt:'naturally full lips',icon:'face',note:'',},
   {id:'lips-heart-shaped',cat:'lips',fa:'لب قلبی',en:'Heart-Shaped Lips',desc:'فرم لب قلبی با کمان مشخص',prompt:'heart-shaped lips with a defined cupid's bow',icon:'face',note:'',},
-  {id:'lips-cupids-bow',cat:'lips',fa:'لب کمانی',en:'Defined Cupid's Bow',desc:'لب با کمان بالایی مشخص',prompt:'lips with a pronounced cupid's bow',icon:'face',note:'',},
+  {id:'lips-cupids-bow',cat:'lips',fa:'لب کمانی',en:'Defined Cupid\'s Bow',desc:'لب با کمان بالایی مشخص',prompt:'lips with a pronounced cupid's bow',icon:'face',note:'',},
   {id:'lips-bottom-heavy',cat:'lips',fa:'لب پایین برجسته',en:'Bottom-Heavy Lips',desc:'لب پایین پرتر از لب بالا',prompt:'fuller lower lip than upper lip',icon:'face',note:'',},
   {id:'lips-top-heavy',cat:'lips',fa:'لب بالا برجسته',en:'Top-Heavy Lips',desc:'لب بالا پرتر از لب پایین',prompt:'fuller upper lip than lower lip',icon:'face',note:'',},
   {id:'lips-wide',cat:'lips',fa:'لب پهن',en:'Wide Lips',desc:'لب‌های پهن',prompt:'naturally wide lips',icon:'face',note:'',},

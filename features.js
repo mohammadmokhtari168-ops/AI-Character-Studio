@@ -43,7 +43,7 @@ window.FEATURES = [
   {id:'body-slim',cat:'body',fa:'اندام لاغر',en:'Slim Build',desc:'حجم کلی بدن باریک است؛ تناسب طبیعی اندام باید حفظ شود.',prompt:'a naturally slim body build, preserving realistic anatomy',icon:'body'},
   {id:'body-average',cat:'body',fa:'اندام متوسط',en:'Average Build',desc:'فرم بدن و حجم عضلات و چربی در محدوده متعادل و طبیعی قرار دارد.',prompt:'a natural average body build with realistic proportions',icon:'body'},
   {id:'style-formal',cat:'style',fa:'استایل رسمی',en:'Formal Outfit',desc:'پوشش مرتب و ساختارمند مانند کت‌وشلوار یا لباس رسمی ساده.',prompt:'wearing a clean, elegant formal outfit',icon:'style'},
-  {id:'style-street',cat:'style',fa:'استایل خیابانی',en:'Streetwear',desc:'پوشش روزمره الهام‌گرفته از مد خیابانی با فرم آزادتر.',prompt:'wearing contemporary casual streetwear',icon:'style'}
+  {id:'style-street',cat:'style',fa:'استایل خیابانی',en:'Streetwear',desc:'پوشش روزمره الهام‌گرفته از مد خیابانی با فرم آزادتر.',prompt:'wearing contemporary casual streetwear',icon:'style'},
 
   // Version 1.2: expanded nose library
   {id:'nose-aquiline',cat:'nose',fa:'بینی عقابی',en:'Aquiline Nose',desc:'پل بینی کمی برجسته و قوس‌دار است و نیمرخ مشخصی ایجاد می‌کند.',prompt:'a naturally aquiline nose with a gently convex bridge',icon:'nose'},

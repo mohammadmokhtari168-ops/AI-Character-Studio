@@ -16,3 +16,5 @@
 /* Ensure preview thumbnails render consistently on GitHub Pages */
 .feature-visual{display:grid;place-items:center;min-height:145px}
 .feature-visual img.feature-preview{display:block;width:100%;height:100%;min-height:145px;object-fit:contain;opacity:1;visibility:visible}
+
+.language-switch{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:11px}.language-switch select{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 9px;font:inherit;color:var(--text)}html[dir='ltr'] .sidebar{border-left:0;border-right:1px solid var(--line)}html[dir='ltr'] .nav-link.active{box-shadow:inset 3px 0 var(--accent)}html[dir='ltr'] .feature-info .english{text-align:left}

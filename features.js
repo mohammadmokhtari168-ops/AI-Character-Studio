@@ -44,4 +44,98 @@ window.FEATURES = [
   {id:'body-average',cat:'body',fa:'اندام متوسط',en:'Average Build',desc:'فرم بدن و حجم عضلات و چربی در محدوده متعادل و طبیعی قرار دارد.',prompt:'a natural average body build with realistic proportions',icon:'body'},
   {id:'style-formal',cat:'style',fa:'استایل رسمی',en:'Formal Outfit',desc:'پوشش مرتب و ساختارمند مانند کت‌وشلوار یا لباس رسمی ساده.',prompt:'wearing a clean, elegant formal outfit',icon:'style'},
   {id:'style-street',cat:'style',fa:'استایل خیابانی',en:'Streetwear',desc:'پوشش روزمره الهام‌گرفته از مد خیابانی با فرم آزادتر.',prompt:'wearing contemporary casual streetwear',icon:'style'}
+
+  // Version 1.2: expanded nose library
+  {id:'nose-aquiline',cat:'nose',fa:'بینی عقابی',en:'Aquiline Nose',desc:'پل بینی کمی برجسته و قوس‌دار است و نیمرخ مشخصی ایجاد می‌کند.',prompt:'a naturally aquiline nose with a gently convex bridge',icon:'nose'},
+  {id:'nose-roman',cat:'nose',fa:'بینی رومی',en:'Roman Nose',desc:'پل بینی برجستگی ملایم و خطی نسبتاً برجسته در نیمرخ دارد.',prompt:'a Roman nose with a prominent, gently curved bridge',icon:'nose'},
+  {id:'nose-button',cat:'nose',fa:'بینی دکمه‌ای',en:'Button Nose',desc:'بینی کوچک با نوک گرد و جمع‌وجور و تناسب طبیعی.',prompt:'a small button nose with a softly rounded tip',icon:'nose'},
+  {id:'nose-bulbous',cat:'nose',fa:'نوک بینی گوشتی',en:'Bulbous Nose Tip',desc:'نوک بینی گردتر و پرتر است؛ بدون اغراق در اندازه.',prompt:'a naturally fuller rounded nasal tip',icon:'nose'},
+  {id:'nose-narrow',cat:'nose',fa:'بینی باریک',en:'Narrow Nose',desc:'پل و پایه بینی باریک‌تر از حالت متوسط دیده می‌شوند.',prompt:'a naturally narrow nasal bridge and alar base',icon:'nose'},
+  {id:'nose-long',cat:'nose',fa:'بینی بلند',en:'Long Nose',desc:'فاصله ریشه تا نوک بینی بیشتر است و با سایر اجزای صورت تناسب دارد.',prompt:'a naturally longer nose with balanced facial proportions',icon:'nose'},
+  {id:'nose-short',cat:'nose',fa:'بینی کوتاه',en:'Short Nose',desc:'طول بینی کمتر است و نوک آن نزدیک‌تر به ناحیه میانی صورت قرار می‌گیرد.',prompt:'a naturally short nose proportionate to the face',icon:'nose'},
+  {id:'nose-hooked',cat:'nose',fa:'بینی قلابی',en:'Hooked Nose',desc:'نوک بینی در نیمرخ کمی رو به پایین متمایل است.',prompt:'a subtly hooked nose with a downward-angled tip',icon:'nose'},
+  {id:'nose-flat-bridge',cat:'nose',fa:'پل بینی کم‌ارتفاع',en:'Low Nose Bridge',desc:'ارتفاع پل بینی از نمای روبه‌رو و سه‌رخ ملایم‌تر دیده می‌شود.',prompt:'a naturally low nasal bridge',icon:'nose'},
+  {id:'nose-defined-bridge',cat:'nose',fa:'پل بینی برجسته',en:'High Nose Bridge',desc:'پل بینی ارتفاع و تعریف بیشتری دارد، با حفظ تناسب طبیعی.',prompt:'a naturally high, well-defined nasal bridge',icon:'nose'},
+
+  // Version 1.2: expanded hair library
+  {id:'hair-wavy',cat:'hair',fa:'موی موج‌دار',en:'Wavy Hair',desc:'مو موج‌های S شکل نرم و طبیعی دارد.',prompt:'naturally wavy hair with soft S-shaped waves',icon:'hair'},
+  {id:'hair-coily',cat:'hair',fa:'موی خیلی فر و فنری',en:'Coily Hair',desc:'فرهای ریز و متراکم با حجم طبیعی و بافت مشخص.',prompt:'tightly coiled natural hair with defined dense texture',icon:'hair'},
+  {id:'hair-buzzcut',cat:'hair',fa:'مدل بازکات',en:'Buzz Cut',desc:'مو در تمام سر بسیار کوتاه و یکدست اصلاح شده است.',prompt:'a clean, evenly clipped buzz cut hairstyle',icon:'hair'},
+  {id:'hair-undercut',cat:'hair',fa:'مدل آندرکات',en:'Undercut',desc:'کناره‌ها کوتاه یا تراشیده و بخش بالایی بلندتر است.',prompt:'an undercut hairstyle with short sides and longer top',icon:'hair'},
+  {id:'hair-fade',cat:'hair',fa:'مدل فید',en:'Fade Haircut',desc:'مو در کناره‌ها به‌تدریج از کوتاه به بلند تغییر می‌کند.',prompt:'a clean gradual fade haircut on the sides',icon:'hair'},
+  {id:'hair-mullet',cat:'hair',fa:'مدل مولت',en:'Mullet',desc:'پشت مو بلندتر از کناره‌ها و جلوی سر است.',prompt:'a modern mullet haircut, longer at the back',icon:'hair'},
+  {id:'hair-emo',cat:'hair',fa:'مدل ایمو',en:'Emo Hairstyle',desc:'لایه‌های نامتقارن با چتری‌های رو به پایین و پوشاننده بخشی از پیشانی.',prompt:'a layered emo hairstyle with side-swept fringe falling forward',icon:'hair'},
+  {id:'hair-fringe',cat:'hair',fa:'چتری صاف',en:'Straight Fringe',desc:'بخش جلویی مو به شکل چتری صاف روی پیشانی قرار می‌گیرد.',prompt:'a straight fringe haircut resting naturally across the forehead',icon:'hair'},
+  {id:'hair-curtain',cat:'hair',fa:'مدل چتری پرده‌ای',en:'Curtain Hair',desc:'فرق مرکزی یا نزدیک به مرکز با دو بخش مو در دو طرف صورت.',prompt:'a curtain hairstyle with a soft center part framing the face',icon:'hair'},
+  {id:'hair-side-part',cat:'hair',fa:'فرق کج',en:'Side Part',desc:'مو با فرق مشخص به یک سمت شانه شده است.',prompt:'a neat side-parted hairstyle combed naturally to one side',icon:'hair'},
+  {id:'hair-afro',cat:'hair',fa:'مدل آفرو',en:'Afro',desc:'حجم مو به‌صورت گرد و متراکم اطراف سر حفظ می‌شود.',prompt:'a naturally rounded afro hairstyle with realistic volume',icon:'hair'},
+  {id:'hair-bob',cat:'hair',fa:'مدل باب',en:'Bob Cut',desc:'قد مو معمولاً تا اطراف چانه یا فک است.',prompt:'a classic bob haircut around chin length',icon:'hair'},
+  {id:'hair-pixie',cat:'hair',fa:'مدل پیکسی',en:'Pixie Cut',desc:'مدل کوتاه و لایه‌لایه با حجم کنترل‌شده در بالای سر.',prompt:'a short layered pixie haircut',icon:'hair'},
+  {id:'hair-ponytail',cat:'hair',fa:'دم‌اسبی',en:'Ponytail',desc:'موها در پشت سر جمع و با کش بسته شده‌اند.',prompt:'hair gathered into a natural ponytail',icon:'hair'},
+  {id:'hair-bun',cat:'hair',fa:'گوجه‌ای',en:'Hair Bun',desc:'موها در پشت یا بالای سر به شکل جمع‌شده قرار گرفته‌اند.',prompt:'hair neatly gathered into a bun',icon:'hair'},
+  {id:'hair-dreadlocks',cat:'hair',fa:'دِرِدلاک',en:'Dreadlocks',desc:'دسته‌های پیچ‌خورده و طنابی‌شکل با طول و تراکم طبیعی.',prompt:'natural dreadlocks with clearly defined rope-like sections',icon:'hair'},
+  {id:'hair-braids',cat:'hair',fa:'بافت مو',en:'Braided Hair',desc:'مو در یک یا چند دسته به شکل بافته‌شده مرتب شده است.',prompt:'neatly braided hair with visible realistic braid texture',icon:'hair'},
+  {id:'hair-layered',cat:'hair',fa:'موی لایه‌لایه',en:'Layered Hair',desc:'قد مو در لایه‌های مختلف تنظیم شده تا حرکت و حجم طبیعی ایجاد کند.',prompt:'a layered haircut with natural movement and dimension',icon:'hair'},
+
+  // Version 1.2: facial hair
+  {id:'beard-clean',cat:'beard',fa:'بدون ریش',en:'Clean Shaven',desc:'پوست صورت بدون ریش و ته‌ریش قابل‌مشاهده است.',prompt:'a completely clean-shaven face with no visible beard or stubble',icon:'beard'},
+  {id:'beard-stubble',cat:'beard',fa:'ته‌ریش کوتاه',en:'Light Stubble',desc:'موهای بسیار کوتاه و پراکنده روی ناحیه ریش دیده می‌شوند.',prompt:'subtle short natural stubble',icon:'beard'},
+  {id:'beard-short',cat:'beard',fa:'ریش کوتاه',en:'Short Beard',desc:'ریش کوتاه و مرتب با خط طبیعی گونه و گردن.',prompt:'a neatly trimmed short beard with natural cheek and neck lines',icon:'beard'},
+  {id:'beard-full',cat:'beard',fa:'ریش کامل',en:'Full Beard',desc:'ریش تمام ناحیه فک و چانه را با تراکم طبیعی می‌پوشاند.',prompt:'a dense full beard with natural texture and shape',icon:'beard'},
+  {id:'beard-long',cat:'beard',fa:'ریش بلند',en:'Long Beard',desc:'ریش بلند و پرپشت که از چانه به سمت پایین امتداد دارد.',prompt:'a very long, full, thick beard extending well below the chin',icon:'beard'},
+  {id:'beard-goatee',cat:'beard',fa:'ریش بزی',en:'Goatee',desc:'موهای صورت عمدتاً در اطراف چانه و زیر لب متمرکز هستند.',prompt:'a defined goatee beard focused around the chin and lower lip',icon:'beard'},
+  {id:'beard-circle',cat:'beard',fa:'ریش دایره‌ای',en:'Circle Beard',desc:'سبیل و ریش چانه به شکل پیوسته و گرد به هم متصل‌اند.',prompt:'a neatly shaped circle beard connecting moustache and chin beard',icon:'beard'},
+  {id:'beard-van-dyke',cat:'beard',fa:'ریش ون‌دایک',en:'Van Dyke Beard',desc:'سبیل و ریش چانه از هم جدا هستند.',prompt:'a Van Dyke beard with a separate moustache and pointed chin beard',icon:'beard'},
+  {id:'beard-moustache',cat:'beard',fa:'فقط سبیل',en:'Moustache Only',desc:'فقط سبیل وجود دارد و گونه‌ها و چانه بدون ریش هستند.',prompt:'a moustache only, with clean-shaven cheeks and chin',icon:'beard'},
+  {id:'beard-no-moustache',cat:'beard',fa:'ریش بدون سبیل',en:'Beard Without Moustache',desc:'ریش چانه و فک وجود دارد اما لب بالا کاملاً بدون سبیل است.',prompt:'a full beard without any moustache; keep the upper lip completely clean-shaven',icon:'beard'},
+
+  // Version 1.2: body types and proportions
+  {id:'body-athletic',cat:'body',fa:'اندام ورزیده',en:'Athletic Build',desc:'بدن متناسب و فعال با تعریف عضلانی طبیعی، بدون اغراق.',prompt:'a naturally athletic build with moderate realistic muscle definition',icon:'body'},
+  {id:'body-muscular',cat:'body',fa:'اندام عضلانی',en:'Muscular Build',desc:'حجم عضلات بیشتر و مشخص‌تر، با آناتومی واقع‌گرایانه.',prompt:'a visibly muscular but anatomically realistic body build',icon:'body'},
+  {id:'body-stocky',cat:'body',fa:'اندام تنومند',en:'Stocky Build',desc:'بدن نسبتاً کوتاه‌تر و پهن‌تر با حجم طبیعی.',prompt:'a naturally stocky body build with a broader frame',icon:'body'},
+  {id:'body-heavy',cat:'body',fa:'اندام درشت و پُرحجم',en:'Heavyset Build',desc:'حجم کلی بدن بیشتر است و توزیع طبیعی چربی بدن حفظ می‌شود.',prompt:'a naturally heavyset body with realistic fat distribution and proportions',icon:'body'},
+  {id:'body-curvy',cat:'body',fa:'اندام منحنی',en:'Curvy Build',desc:'انحنای طبیعی کمر و لگن با حفظ تناسبات واقعی بدن.',prompt:'a naturally curvy body shape with realistic proportions',icon:'body'},
+  {id:'body-petite',cat:'body',fa:'اندام ریزنقش',en:'Petite Build',desc:'استخوان‌بندی و مقیاس کلی بدن ظریف‌تر است، بدون تغییر غیرطبیعی.',prompt:'a naturally petite body frame with realistic anatomy',icon:'body'},
+  {id:'body-tall',cat:'body',fa:'قد بلند',en:'Tall Stature',desc:'قد کلی شخصیت بلندتر از میانگین به نظر می‌رسد.',prompt:'a naturally tall stature with balanced limb proportions',icon:'body'},
+  {id:'body-short',cat:'body',fa:'قد کوتاه',en:'Short Stature',desc:'قد کلی شخصیت کوتاه‌تر از میانگین است و تناسب اندام طبیعی می‌ماند.',prompt:'a naturally shorter stature with balanced body proportions',icon:'body'},
+
+  // Version 1.2: clothing and personal style
+  {id:'clothing-suit',cat:'clothing',fa:'کت‌وشلوار',en:'Suit',desc:'کت و شلوار رسمی با برش متناسب و ظاهر مرتب.',prompt:'wearing a well-tailored formal suit',icon:'clothing'},
+  {id:'clothing-shirt',cat:'clothing',fa:'پیراهن',en:'Button-Up Shirt',desc:'پیراهن دکمه‌دار ساده یا رسمی با یقه مشخص.',prompt:'wearing a clean button-up shirt',icon:'clothing'},
+  {id:'clothing-hoodie',cat:'clothing',fa:'هودی',en:'Hoodie',desc:'سویشرت کلاه‌دار با فرم راحت و روزمره.',prompt:'wearing a casual hoodie',icon:'clothing'},
+  {id:'clothing-tshirt',cat:'clothing',fa:'تی‌شرت',en:'T-Shirt',desc:'تی‌شرت ساده با برش طبیعی و بدون طرح اجباری.',prompt:'wearing a simple well-fitted T-shirt',icon:'clothing'},
+  {id:'clothing-jacket',cat:'clothing',fa:'کاپشن',en:'Jacket',desc:'لباس رویی کاربردی با یقه و جزئیات دوخت مشخص.',prompt:'wearing a casual structured jacket',icon:'clothing'},
+  {id:'clothing-leather',cat:'clothing',fa:'کت چرم',en:'Leather Jacket',desc:'کت چرمی با بافت طبیعی و درخشش کنترل‌شده.',prompt:'wearing a realistic leather jacket with subtle natural sheen',icon:'clothing'},
+  {id:'clothing-denim',cat:'clothing',fa:'لباس جین',en:'Denim Outfit',desc:'پوشش جین با بافت پارچه و دوخت قابل‌مشاهده.',prompt:'wearing a denim outfit with realistic fabric texture and seams',icon:'clothing'},
+  {id:'clothing-sweater',cat:'clothing',fa:'پلیور',en:'Sweater',desc:'پلیور بافتنی با بافت پارچه مشخص.',prompt:'wearing a knitted sweater with visible fabric texture',icon:'clothing'},
+  {id:'clothing-sportswear',cat:'clothing',fa:'لباس ورزشی',en:'Sportswear',desc:'لباس ورزشی راحت و کاربردی با برش مناسب حرکت.',prompt:'wearing practical modern sportswear',icon:'clothing'},
+  {id:'clothing-dress',cat:'clothing',fa:'پیراهن زنانه',en:'Dress',desc:'پیراهن یک‌تکه با فرم و قد قابل‌تغییر.',prompt:'wearing a tasteful dress with natural fabric drape',icon:'clothing'},
+  {id:'clothing-skirt',cat:'clothing',fa:'دامن',en:'Skirt Outfit',desc:'دامن با فرم و قد طبیعی و متناسب با استایل.',prompt:'wearing a skirt outfit with realistic fabric folds',icon:'clothing'},
+  {id:'clothing-coat',cat:'clothing',fa:'پالتو',en:'Coat',desc:'پالتوی بلند یا کوتاه با فرم ساختارمند.',prompt:'wearing a tailored coat with realistic fabric texture',icon:'clothing'},
+  {id:'clothing-uniform',cat:'clothing',fa:'یونیفرم',en:'Uniform',desc:'لباس یکدست و هماهنگ با طراحی ساده و کاربردی.',prompt:'wearing a clean realistic uniform',icon:'clothing'},
+
+  // Version 1.2: visual styles
+  {id:'style-casual',cat:'style',fa:'استایل روزمره',en:'Casual Style',desc:'پوشش راحت و ساده برای استفاده روزانه.',prompt:'a relaxed everyday casual fashion style',icon:'style'},
+  {id:'style-sporty',cat:'style',fa:'استایل اسپرت',en:'Sporty Style',desc:'ترکیب لباس‌های ورزشی و روزمره با حس پرتحرک.',prompt:'a clean sporty casual fashion style',icon:'style'},
+  {id:'style-minimal',cat:'style',fa:'استایل مینیمال',en:'Minimalist Style',desc:'رنگ‌ها و فرم‌های ساده با جزئیات محدود و هماهنگ.',prompt:'a minimalist fashion style with clean lines and restrained details',icon:'style'},
+  {id:'style-vintage',cat:'style',fa:'استایل وینتیج',en:'Vintage Style',desc:'لباس و جزئیات الهام‌گرفته از دوره‌های گذشته.',prompt:'a tasteful vintage-inspired fashion style',icon:'style'},
+  {id:'style-goth',cat:'style',fa:'استایل گوتیک',en:'Goth Style',desc:'پوشش تیره با فرم‌ها و جزئیات شاخص گوتیک.',prompt:'a dark gothic fashion style with refined details',icon:'style'},
+  {id:'style-punk',cat:'style',fa:'استایل پانک',en:'Punk Style',desc:'ترکیب جسورانه لباس‌ها، لایه‌ها و جزئیات پانک.',prompt:'a punk-inspired fashion style with layered details',icon:'style'},
+  {id:'style-elegant',cat:'style',fa:'استایل شیک',en:'Elegant Style',desc:'پوشش آراسته با برش و جزئیات ظریف.',prompt:'an elegant refined fashion style',icon:'style'},
+  {id:'style-bohemian',cat:'style',fa:'استایل بوهمین',en:'Bohemian Style',desc:'پارچه‌ها و لایه‌های آزاد با حس هنری و غیررسمی.',prompt:'a relaxed bohemian fashion style with flowing layers',icon:'style'},
+  {id:'style-korean',cat:'style',fa:'استایل کره‌ای',en:'Korean Street Style',desc:'ترکیب لایه‌ای و مرتب با سیلوئت‌های مدرن خیابانی.',prompt:'a modern Korean-inspired street fashion style',icon:'style'},
+  {id:'style-cyberpunk',cat:'style',fa:'استایل سایبرپانک',en:'Cyberpunk Style',desc:'لباس آینده‌نگر با جزئیات تکنولوژیک و رنگ‌های نئونی کنترل‌شده.',prompt:'a futuristic cyberpunk fashion style with restrained neon accents',icon:'style'},
+
+  // Version 1.2: accessories
+  {id:'accessory-glasses',cat:'accessories',fa:'عینک طبی',en:'Prescription Glasses',desc:'فریم عینک با اندازه و فرم متناسب با صورت.',prompt:'wearing realistic prescription glasses with a well-fitted frame',icon:'accessories'},
+  {id:'accessory-sunglasses',cat:'accessories',fa:'عینک آفتابی',en:'Sunglasses',desc:'عینک آفتابی با فریم مشخص و بازتاب طبیعی.',prompt:'wearing stylish sunglasses with realistic reflections',icon:'accessories'},
+  {id:'accessory-earrings',cat:'accessories',fa:'گوشواره',en:'Earrings',desc:'گوشواره با اندازه و جای‌گیری طبیعی روی گوش.',prompt:'wearing subtle realistic earrings',icon:'accessories'},
+  {id:'accessory-necklace',cat:'accessories',fa:'گردنبند',en:'Necklace',desc:'گردنبند با زنجیر و آویز طبیعی روی گردن.',prompt:'wearing a realistic necklace with natural placement',icon:'accessories'},
+  {id:'accessory-cap',cat:'accessories',fa:'کلاه کپ',en:'Baseball Cap',desc:'کلاه کپ با لبه جلویی و فرم طبیعی روی سر.',prompt:'wearing a baseball cap fitted naturally on the head',icon:'accessories'},
+  {id:'accessory-beanie',cat:'accessories',fa:'کلاه بافتنی',en:'Beanie',desc:'کلاه بافتنی ساده با بافت پارچه مشخص.',prompt:'wearing a knitted beanie with visible fabric texture',icon:'accessories'},
+  {id:'accessory-piercing',cat:'accessories',fa:'پیرسینگ گوش',en:'Ear Piercing',desc:'پیرسینگ کوچک و طبیعی در محل مناسب گوش.',prompt:'wearing a small realistic ear piercing',icon:'accessories'},
+  {id:'accessory-watch',cat:'accessories',fa:'ساعت مچی',en:'Wristwatch',desc:'ساعت مچی با بند و صفحه قابل‌مشاهده.',prompt:'wearing a realistic wristwatch',icon:'accessories'},
+  {id:'accessory-scarf',cat:'accessories',fa:'شال یا روسری',en:'Scarf',desc:'پارچه‌ای با چین طبیعی که دور گردن یا سر قرار می‌گیرد.',prompt:'wearing a neatly draped scarf with realistic fabric folds',icon:'accessories'},
+  {id:'accessory-backpack',cat:'accessories',fa:'کوله‌پشتی',en:'Backpack',desc:'کوله‌پشتی با بندهای طبیعی روی شانه‌ها.',prompt:'wearing a practical backpack with natural shoulder straps',icon:'accessories'}
+
 ];

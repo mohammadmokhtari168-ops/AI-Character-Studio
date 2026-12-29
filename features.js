@@ -136,7 +136,7 @@ window.FEATURES = [
   {id:'accessory-piercing',cat:'accessories',fa:'پیرسینگ گوش',en:'Ear Piercing',desc:'پیرسینگ کوچک و طبیعی در محل مناسب گوش.',prompt:'wearing a small realistic ear piercing',icon:'accessories'},
   {id:'accessory-watch',cat:'accessories',fa:'ساعت مچی',en:'Wristwatch',desc:'ساعت مچی با بند و صفحه قابل‌مشاهده.',prompt:'wearing a realistic wristwatch',icon:'accessories'},
   {id:'accessory-scarf',cat:'accessories',fa:'شال یا روسری',en:'Scarf',desc:'پارچه‌ای با چین طبیعی که دور گردن یا سر قرار می‌گیرد.',prompt:'wearing a neatly draped scarf with realistic fabric folds',icon:'accessories'},
-  {id:'accessory-backpack',cat:'accessories',fa:'کوله‌پشتی',en:'Backpack',desc:'کوله‌پشتی با بندهای طبیعی روی شانه‌ها.',prompt:'wearing a practical backpack with natural shoulder straps',icon:'accessories'}
+  {id:'accessory-backpack',cat:'accessories',fa:'کوله‌پشتی',en:'Backpack',desc:'کوله‌پشتی با بندهای طبیعی روی شانه‌ها.',prompt:'wearing a practical backpack with natural shoulder straps',icon:'accessories'},
 
   {id:'gender-female',cat:'gender',fa:'زن',en:'Female',desc:'زن',prompt:'female character representation',icon:'face',note:'',},
   {id:'gender-male',cat:'gender',fa:'مرد',en:'Male',desc:'مرد',prompt:'male character representation',icon:'face',note:'',},

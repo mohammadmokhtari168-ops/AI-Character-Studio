@@ -12,3 +12,7 @@
 .feature-card{min-width:0}
 .feature-tag{border-radius:20px;padding:4px 8px;background:#20283a}
 @media(max-width:520px){.feature-preview{padding:5px}}
+
+/* Ensure preview thumbnails render consistently on GitHub Pages */
+.feature-visual{display:grid;place-items:center;min-height:145px}
+.feature-visual img.feature-preview{display:block;width:100%;height:100%;min-height:145px;object-fit:contain;opacity:1;visibility:visible}

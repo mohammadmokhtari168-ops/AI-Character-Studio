@@ -4,3 +4,11 @@
 
 /* Face-shape learning notes */
 .feature-note{border-right:2px solid #8e82d6;background:#1b2030;border-radius:8px;padding:8px 10px;margin:9px 0 12px;display:grid;gap:4px}.feature-note b{font-size:10px;color:#c7bcff}.feature-note span{font-size:10px;line-height:1.8;color:#b1bbce}.feature-info p{min-height:0}
+
+/* Version 1.2 visual reference cards */
+.feature-visual{overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#3a3b60 0,#20283b 72%)}
+.feature-preview{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;padding:7px;filter:drop-shadow(0 10px 18px #090b18aa)}
+.feature-visual svg{width:100%;height:100%;max-width:190px;max-height:135px}
+.feature-card{min-width:0}
+.feature-tag{border-radius:20px;padding:4px 8px;background:#20283a}
+@media(max-width:520px){.feature-preview{padding:5px}}
